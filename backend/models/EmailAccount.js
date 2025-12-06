@@ -1,0 +1,1 @@
+// Email account model
